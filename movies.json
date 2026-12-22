@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Sample Film",
+    "poster": "https://example.com/poster.jpg",
+    "video_url": "https://example.com/video.mp4",
+    "genre": "Sci-Fi",
+    "row": "movies",
+    "tag": "HD",
+    "year": "2026",
+    "audio": "Hindi",
+    "duration_sec": 180,
+    "description": "Film ki short kahani yahan likho."
+  }
+]
