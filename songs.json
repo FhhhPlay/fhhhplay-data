@@ -1,11 +1,12 @@
 [
   {
-    "title": "Mera Gaana",
-    "artist": "Artist Name",
-    "audio_url": "https://example.com/song.mp3",
-    "cover": "https://example.com/cover.jpg",
-    "mood": "Lo-Fi",
-    "duration_sec": 180,
-    "lyrics": "[00:00] Pehli line\n[00:05] Doosri line"
+    "id": "royalty",
+    "title": "Royalty",
+    "artist": "Egzod & Maestro Chives ft. Neoni (NCS)",
+    "album": "NoCopyrightSounds",
+    "mood": "Synthwave",
+    "duration_sec": 220,
+    "audio_url": "https://raw.githubusercontent.com/FhhhPlay/fhhhplay-data/main/royalty.mp3.mp3",
+    "lyrics": ""
   }
 ]
